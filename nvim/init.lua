@@ -1,2 +1,2 @@
-require("mikeylau.core")
-require("mikeylau.lazy")
+require("config")
+require("plugins")
