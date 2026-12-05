@@ -17,7 +17,7 @@
     },
     "gruvbox.nvim": {
       "rev": "61b0b3be2f0cfd521667403a0367298144d6c165",
-      "src": "https://github.com/ellisonleao/gruvbox.nvim.git",
+      "src": "https://github.com/ellisonleao/gruvbox.nvim",
       "version": "'61b0b3be2f0cfd521667403a0367298144d6c165'"
     },
     "indent-blankline.nvim": {
@@ -52,13 +52,17 @@
     },
     "nvim-tree.lua": {
       "rev": "85d1145ac71c1b8e1423862c78165a1f609faf60",
-      "src": "https://github.com/nvim-tree/nvim-tree.lua.git",
+      "src": "https://github.com/nvim-tree/nvim-tree.lua",
       "version": "'85d1145ac71c1b8e1423862c78165a1f609faf60'"
     },
     "nvim-treesitter": {
       "rev": "81295eb0c5fc05ab3796a28c9f160c3ac4098106",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'81295eb0c5fc05ab3796a28c9f160c3ac4098106'"
+    },
+    "plenary.nvim": {
+      "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
+      "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "trouble.nvim": {
       "rev": "748ca2789044607f19786b1d837044544c55e80a",
